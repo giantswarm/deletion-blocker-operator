@@ -8,7 +8,7 @@ require (
 	github.com/ghodss/yaml v1.0.0
 	github.com/giantswarm/microerror v0.4.1
 	github.com/go-logr/logr v1.4.4
-	github.com/onsi/gomega v1.46.0
+	github.com/onsi/gomega v1.47.4
 	github.com/pkg/errors v0.9.1
 	k8s.io/api v0.38.0
 	k8s.io/apimachinery v0.38.0
